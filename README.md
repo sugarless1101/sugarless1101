@@ -13,7 +13,7 @@ Webセキュリティと生成AIセキュリティに関心のある専門学校
 **Security:** Burp Suite · OWASP ZAP · Wireshark · Nmap  
 **Frameworks:** Laravel
 **AI/LLM:** OpenAI API · Claude Code · MCP  
-**Infra:** Linux (RHEL系) · WSL2 · SQLite  
+**Infra:** Linux (RHEL系) · SQLite  
 **Other:** Git · Docker · Notion
 
 ## Projects
