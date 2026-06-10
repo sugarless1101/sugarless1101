@@ -1,14 +1,11 @@
 # 佐藤 征暉 / Masaki Sato (Sugarless1101)
-
 Webセキュリティと生成AIセキュリティに関心のある専門学校生です。  
 「脆弱性を見つける」だけでなく、評価し、対策を設計し、安全なプロダクトを作る一連のプロセスに興味があります。
 
 ## Certifications
-
 **CompTIA Security+** · **CompTIA Network+** · **EC-Council CCT**
 
 ## Tech Stack
-
 **Languages:** PHP · Python
 **Security:** Burp Suite · OWASP ZAP · Wireshark · Nmap  
 **Frameworks:** Laravel
@@ -17,6 +14,10 @@ Webセキュリティと生成AIセキュリティに関心のある専門学校
 **Other:** Git · Docker · Notion
 
 ## Projects
+
+### 🛡️ Deno [CVE-2026-49411](https://github.com/denoland/deno/security/advisories/GHSA-v8fw-85r8-5m23)
+`node:net` の numeric hostname alias（`2130706433` 等）が `--deny-net` の resolved-IP deny check をバイパスする脆弱性を発見・報告。  
+CVSS 6.5 / CWE-284。v2.7.14 affected → v2.8.0 で修正（Reporter credit）。
 
 ### 🐱 [mental-cat](https://github.com/sugarless1101/mental-cat)
 猫AIに話しかけるだけでメンタルヘルスデータを受動的に記録するWebアプリ。  
@@ -32,5 +33,7 @@ SQLインジェクション学習用のやられアプリ。Laravel 12 × SQLite
 NVD APIでCVEを照会するポートスキャナー。Pythonでスクラッチ実装。  
 `studies/` フォルダに段階的な学習過程を記録し、思考プロセスを残す構成。
 
+## Activities
+**セキュリティ・キャンプ2026 全国大会 専門B（プロダクトセキュリティクラス）** 選考通過
 
 [![Zenn](https://img.shields.io/badge/Zenn-3EA8FF?logo=zenn&logoColor=white)](https://zenn.dev/sugarless1101)
